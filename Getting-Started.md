@@ -1,13 +1,13 @@
-# Welcome to the uncommitted wiki!
+# Getting Started
 
-This guide will help you contribute to the project, whether you're fixing a typo or building a new feature!
+Welcome! If you're new to collaborative projects, follow these steps to get set up:
 
-## Step-by-step:
+## 1. Set up Git
 
-1. Fork the repo
-2. Clone your fork locally
-3. Create a new branch for your feature
-4. Make changes and commit them
-5. Push your branch
-6. Open a Pull Request
+If you haven't already, [install Git](https://git-scm.com/downloads) and configure it:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+
 
