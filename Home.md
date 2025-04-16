@@ -11,6 +11,7 @@ This wiki will guide you through how to contribute to **The Uncommitted** projec
 5. [Push Your Branch](Push-Your-Branch)
 6. [Open a Pull Request](Open-a-Pull-Request)
 7. [Using Issues](Using-Issues)
+8. [Review and Approve Pull Requests](Review-and-Approve-Pull-Requests)
 
 If you're not sure where to begin, head over to **[Getting Started](Getting-Started)**.
 
